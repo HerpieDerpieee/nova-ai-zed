@@ -1,0 +1,10 @@
+{
+  "language_models": {
+    "openai_compatible": {
+      "nova-ai": {
+        "api_url": "https://api.nova.datalabrotterdam.nl/v1",
+        "available_models": []
+      }
+    }
+  }
+}

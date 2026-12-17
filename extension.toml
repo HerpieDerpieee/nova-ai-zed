@@ -1,0 +1,8 @@
+id = "nova-ai-zed"
+name = "Nova AI"
+version = "1.0.0"
+schema_version = 1
+authors = ["Valentijn van der Jagt"]
+description = "Configuration utilities for using Nova AI models with Zed's OpenAI-compatible provider support."
+repository = "https://github.com/Datalab-Rotterdam/nova-ai-vscode"
+license = "Apache-2.0"
