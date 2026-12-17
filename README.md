@@ -1,5 +1,4 @@
 # Nova AI for Zed
-
 Use Nova AI models in Zed's Agent Panel through Zed's native OpenAI-compatible provider support.
 
 Nova AI exposes an OpenAI-compatible `/v1` API at:
@@ -7,6 +6,8 @@ Nova AI exposes an OpenAI-compatible `/v1` API at:
 ```text
 https://api.nova.datalabrotterdam.nl/v1
 ```
+
+**NOTE:** that this is a COMPLETELY VIBE-CODED project. (made with Nova AI, ironically) and a copy of [nova-ai-vscode](https://github.com/Datalab-Rotterdam/nova-ai-vscode.git) on github. I just wanted it to work with zed too, but couldnt be bothered to write all this myself.
 
 ## Important: Zed extension scope
 
